@@ -35,7 +35,7 @@ GET {{AdventureWorksApi_HostAddress}}/api/clientes/1000/resumen
 Accept: application/json
 
 ###
-PUT {{AdventureWorksApi_HostAddress}}/api/productos/0/precio
+PUT {{AdventureWorksApi_HostAddress}}/api/productos/1/precio
 Content-Type: application/json
 
-{ "nuevoprecio": 0}
+{ "nuevoprecio": 1500}
